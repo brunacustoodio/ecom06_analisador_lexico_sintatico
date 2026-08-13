@@ -1,0 +1,7 @@
+# Arquivos objeto (regeneráveis pelo processo de build descrito no README)
+*.o
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp

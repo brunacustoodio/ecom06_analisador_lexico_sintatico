@@ -1,0 +1,7 @@
+startProgram
+        int i << 0;
+        run(i < 4){
+        out(deu certo);
+};
+endProgram
+	

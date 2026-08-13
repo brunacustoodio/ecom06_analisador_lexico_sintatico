@@ -1,0 +1,62 @@
+startProgram
+	int nota1 << 0;
+	int nota2 << 0;	
+	int nota3 << 0;		
+	int nota4 << 0;
+	int result << 0;
+    int count << 0;
+
+    repeat(result == 0){
+        out(Entre com um valor nota1);
+	    *.;
+	    InInt(nota1);
+	    *.;
+        count << count + 1;
+        this(count == 1){
+            out(Entre com um valor nota2);
+	        *.;
+	        InInt(nota2);
+	        *.;
+        };
+        count << count + 1;
+        this(count == 2){
+            out(Entre com um valor nota3);
+	        *.;
+	        InInt(nota3);
+	        *.;
+        };
+        count << count + 1;
+        this(count == 3){
+            out(Entre com um valor nota4);
+	        *.;
+	        InInt(nota4);
+	        *.;
+        };
+        result << 1;
+    };
+
+    this(nota1 >= 6){
+		out(primeiro aluno aprovado);
+	}or{
+		out(primeiro aluno reprovado);
+	};
+	*.;
+    this(nota2 >= 6){
+		out(segundo aluno aprovado);
+	}or{
+		out(segundo aluno reprovado);
+	};
+	*.;
+    this(nota3 >= 6){
+		out(terceiro aluno aprovado);
+	}or{
+		out(terceiro aluno reprovado);
+	};
+	*.;
+    this(nota4 >= 6){
+		out(quarto aluno aprovado);
+	}or{
+		out(quarto aluno reprovado);
+	};
+	*.;
+endProgram

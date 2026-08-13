@@ -1,0 +1,19 @@
+ como compilar nossa linguagem?
+ 
+ UTLIZE LINUX. Para rodar o compilador do José e da Bruna.
+
+Primeiro rode yacc -d parser.y
+
+segundo compile usando g++ -c y.tab.c -o y.tab.o
+
+depois use flex lexer.l
+
+compile o lexer g++ -c lex.yy.c -o lex.yy.o
+
+Crie um executavel do compilador g++ lex.yy.o y.tab.o -o program
+
+Por ultimo insira um arquivo ex: ./program arquivo.txt(contendo programa ZeBru) 
+
+rode o programa no g++ (compilador cc) g++ arquivo.txt.cc -o arquivo de destino.exe
+
+E agora abra o programa  ./destino.exe
