@@ -1,4 +1,4 @@
-# Analisador Léxico e Sintático — Linguagem ZeBru
+# Analisador Léxico e Sintático 
 
 Trabalho da disciplina **ECOM06/ECOM06A — Compiladores** (Universidade Federal de Itajubá), proposto pela professora Thatyana de Faria Piola Seraphim.
 
